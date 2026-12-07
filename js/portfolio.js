@@ -388,8 +388,8 @@
       thumbClass: 'project-thumb--hsk',
       thumbSvg: THUMBNAILS.hsk,
       tech: ['HTML5', 'CSS3', 'Modular JavaScript'],
-      liveUrl: 'https://solartize.github.io/hoc-tieng-trung/',
-      sourceUrl: 'https://github.com/solartize/hoc-tieng-trung',
+      liveUrl: 'https://solartize.github.io/chinese-studio/',
+      sourceUrl: 'https://github.com/solartize/chinese-studio',
       en: {
         status: 'Live · HSK Trainer',
         subtitle: 'HSK Mandarin Trainer',
