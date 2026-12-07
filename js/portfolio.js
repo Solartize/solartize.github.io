@@ -383,7 +383,7 @@
       }
     },
     {
-      id: 'hsk-mandarin-trainer',
+      id: 'chinese-studio',
       categories: ['edtech'],
       thumbClass: 'project-thumb--hsk',
       thumbSvg: THUMBNAILS.hsk,
