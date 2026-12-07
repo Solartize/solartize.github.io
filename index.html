@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nguyễn Minh Tuấn Lâm (Solartize) — ECE &amp; Automation Portfolio</title>
+  <meta name="description" content="Portfolio of Nguyễn Minh Tuấn Lâm (Solartize), Electrical &amp; Computer Engineering undergraduate at Vietnamese-German University (VGU) focused on Automation Technology, Embedded IoT, and Modern Web Engineering.">
+  <meta name="author" content="Nguyễn Minh Tuấn Lâm (Solartize)">
+  <meta name="theme-color" content="#090d16">
+  <link rel="canonical" href="https://solartize.github.io/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solartize.github.io/">
+  <meta property="og:title" content="Nguyễn Minh Tuấn Lâm (Solartize) — ECE &amp; Automation Portfolio">
+  <meta property="og:description" content="Electrical &amp; Computer Engineering undergraduate at VGU bridging embedded IoT hardware with modern interactive web engineering.">
+
+  <!-- Inline SVG Favicon (zero extra network requests) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090d16'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%2338bdf8' stroke-opacity='0.45' stroke-width='2'/%3E%3Cpath d='M20 42L32 18L44 42' fill='none' stroke='%2322d3ee' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='43' r='4' fill='%2338bdf8'/%3E%3C/svg%3E">
+
+  <!-- Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="js/portfolio.js" defer></script>
+</head>
+<body>
+  <!-- Skip Link for Keyboard Accessibility -->
+  <a href="#main-content" class="skip-link" data-i18n="a11y.skip">Skip to main content</a>
+
+  <!-- Reading Progress Bar -->
+  <div class="reading-progress" aria-hidden="true">
+    <div class="reading-progress__bar" id="readingProgressBar"></div>
+  </div>
+
+  <!-- Technical Coordinate Grid Background -->
+  <div class="bg-grid" aria-hidden="true">
+    <div class="bg-grid__glow bg-grid__glow--top"></div>
+    <div class="bg-grid__glow bg-grid__glow--bottom"></div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Solartize Home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+            <rect x="1.5" y="1.5" width="25" height="25" rx="7" stroke="url(#brandGrad)" stroke-width="1.5"/>
+            <path d="M8.5 19L14 8.5L19.5 19" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="14" cy="19.5" r="2" fill="#38bdf8"/>
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#38bdf8"/>
+                <stop offset="1" stop-color="#0ea5e9" stop-opacity="0.35"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">solartize</span>
+          <span class="brand__domain">.github.io</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link" data-i18n="nav.about">Core Focus</a></li>
+          <li><a href="#projects" class="nav-link" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-switch__btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-switch__btn" data-lang="vi" aria-pressed="false">VI</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="status-pill">
+            <span class="status-pill__dot" aria-hidden="true"></span>
+            <span class="mono" data-i18n="hero.badge">VGU ECE · 100% Merit Scholarship · Frankfurt Track</span>
+          </div>
+
+          <h1 id="hero-title" class="hero__title">
+            Nguyễn Minh Tuấn Lâm
+            <span class="hero__handle mono">(Solartize)</span>
+          </h1>
+
+          <p class="hero__tagline" data-i18n="hero.tagline">
+            Electrical &amp; Computer Engineering (ECE) Undergraduate @ Vietnamese-German University (VGU) | Aspiring Automation Engineer
+          </p>
+
+          <p class="hero__bio" data-i18n="hero.bio">
+            Electrical &amp; Computer Engineering undergraduate (100% Freshman Merit Scholarship), specializing in Automation Technology and pursuing the double-degree exchange track in Frankfurt, Germany. Passionate about bridging embedded IoT hardware with modern web software engineering.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">
+              <span data-i18n="hero.ctaProjects">Explore Projects</span>
+              <svg class="btn__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14"/>
+                <path d="m19 12-7 7-7-7"/>
+              </svg>
+            </a>
+
+            <a href="https://github.com/solartize" target="_blank" rel="noopener noreferrer" class="btn btn--secondary">
+              <svg class="btn__icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+              </svg>
+              <span data-i18n="hero.ctaGithub">GitHub Profile</span>
+            </a>
+
+            <button type="button" class="btn btn--ghost" id="copyContactBtn">
+              <svg class="btn__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              <span id="copyContactLabel" data-i18n="hero.ctaCopy">Copy Contact</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Engineering Telemetry Profile Card -->
+        <aside class="hero__card glass-card reveal" aria-label="Engineering Profile Summary">
+          <div class="telemetry-header">
+            <div class="telemetry-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="mono telemetry-title">sys://profile.config</span>
+            <span class="mono telemetry-status">ONLINE</span>
+          </div>
+
+          <div class="telemetry-body">
+            <div class="telemetry-row">
+              <span class="telemetry-key mono" data-i18n="telemetry.institutionKey">INSTITUTION</span>
+              <span class="telemetry-val" data-i18n="telemetry.institutionVal">Vietnamese-German University (VGU)</span>
+            </div>
+            <div class="telemetry-row">
+              <span class="telemetry-key mono" data-i18n="telemetry.majorKey">TRACK</span>
+              <span class="telemetry-val" data-i18n="telemetry.majorVal">ECE → Automation Technology</span>
+            </div>
+            <div class="telemetry-row">
+              <span class="telemetry-key mono" data-i18n="telemetry.destinationKey">EXCHANGE GOAL</span>
+              <span class="telemetry-val" data-i18n="telemetry.destinationVal">Frankfurt UAS, Germany</span>
+            </div>
+            <div class="telemetry-row">
+              <span class="telemetry-key mono" data-i18n="telemetry.languagesKey">LANGUAGES</span>
+              <span class="telemetry-val mono telemetry-tags">
+                <span>IELTS 7.5</span>
+                <span>DE A1.2</span>
+                <span>HSK 3</span>
+              </span>
+            </div>
+            <div class="telemetry-row">
+              <span class="telemetry-key mono" data-i18n="telemetry.stackKey">CORE STACK</span>
+              <span class="telemetry-val mono telemetry-tags">
+                <span>ESP32</span>
+                <span>C++</span>
+                <span>Vanilla JS</span>
+                <span>REST API</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="telemetry-footer mono">
+            <span>LAT 11.10°N · LON 106.61°E</span>
+            <span>ECE2026</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About & Core Focus Section -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono" data-i18n="about.kicker">01 // CORE FOCUS</span>
+          <h2 id="about-heading" class="section-title" data-i18n="about.title">Engineering Discipline &amp; Focus Areas</h2>
+          <p class="section-subtitle" data-i18n="about.subtitle">
+            Combining embedded hardware reliability with interactive web interfaces and international engineering readiness.
+          </p>
+        </div>
+
+        <div class="focus-grid">
+          <!-- Pillar 1 -->
+          <article class="focus-card glass-card reveal">
+            <div class="focus-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="16" rx="2"/>
+                <rect x="9" y="9" width="6" height="6"/>
+                <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/>
+              </svg>
+            </div>
+            <h3 class="focus-card__title" data-i18n="about.card1Title">Hardware &amp; IoT Prototyping</h3>
+            <p class="focus-card__desc" data-i18n="about.card1Desc">
+              Microcontroller circuit design (ESP32, industrial sensors), HTTP REST API telemetry pipelines, and Blynk IoT cloud integration.
+            </p>
+            <div class="focus-card__tags mono">
+              <span>ESP32</span>
+              <span>C++</span>
+              <span>HTTP REST</span>
+              <span>Blynk IoT</span>
+            </div>
+          </article>
+
+          <!-- Pillar 2 -->
+          <article class="focus-card glass-card reveal">
+            <div class="focus-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="8 6 2 12 8 18"/>
+                <line x1="14" y1="4" x2="10" y2="20"/>
+              </svg>
+            </div>
+            <h3 class="focus-card__title" data-i18n="about.card2Title">Frontend &amp; AI-Assisted Engineering</h3>
+            <p class="focus-card__desc" data-i18n="about.card2Desc">
+              Building interactive web applications (modular HTML/CSS/JS, Chart.js, KaTeX, HTML5 Canvas) integrated with modern AI-assisted development workflows.
+            </p>
+            <div class="focus-card__tags mono">
+              <span>Modular JS</span>
+              <span>Chart.js</span>
+              <span>KaTeX</span>
+              <span>Canvas</span>
+            </div>
+          </article>
+
+          <!-- Pillar 3 -->
+          <article class="focus-card glass-card reveal">
+            <div class="focus-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M2 12h20"/>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+            <h3 class="focus-card__title" data-i18n="about.card3Title">Multilingual &amp; Academic Foundation</h3>
+            <p class="focus-card__desc" data-i18n="about.card3Desc">
+              IELTS 7.5, actively studying German (A1.2) and self-studying Mandarin (HSK 3) to prepare for international engineering teams and exchange programs.
+            </p>
+            <div class="focus-card__tags mono">
+              <span>IELTS 7.5</span>
+              <span>German A1.2</span>
+              <span>HSK 3</span>
+              <span>VGU 100%</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Showcase -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-kicker mono" data-i18n="projects.kicker">02 // FEATURED WORK</span>
+            <h2 id="projects-heading" class="section-title" data-i18n="projects.title">Selected Engineering &amp; Web Projects</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category" id="projectFilters">
+            <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all">
+              <span data-i18n="projects.filterAll">All</span>
+              <span class="filter-btn__count mono" data-count="all">4</span>
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="iot">
+              <span data-i18n="projects.filterIot">IoT &amp; Engineering</span>
+              <span class="filter-btn__count mono" data-count="iot">2</span>
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="edtech">
+              <span data-i18n="projects.filterEdtech">EdTech Web</span>
+              <span class="filter-btn__count mono" data-count="edtech">3</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid" aria-live="polite">
+          <!-- Rendered dynamically by js/portfolio.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimalist Footer -->
+  <footer id="contact" class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <div class="footer-status">
+          <span class="status-pill__dot" aria-hidden="true"></span>
+          <span data-i18n="footer.status">Open to Automation &amp; Embedded Software Internships</span>
+        </div>
+        <p class="footer-copy mono">
+          &copy; 2026 Nguyễn Minh Tuấn Lâm (Solartize) · <span data-i18n="footer.built">Built with Pure HTML5, CSS3 &amp; Vanilla JS</span>
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://github.com/solartize" target="_blank" rel="noopener noreferrer" class="footer-link">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+          </svg>
+          <span class="mono">github.com/solartize</span>
+        </a>
+        <a href="#top" class="footer-top mono" aria-label="Back to top">
+          &uarr; <span data-i18n="footer.top">Top</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Project Technical Details Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel glass-card" tabindex="-1">
+      <div class="modal-header">
+        <div>
+          <div class="modal-meta">
+            <span class="badge badge--status mono" id="modalStatus"></span>
+            <span class="modal-subtitle mono" id="modalSubtitle"></span>
+          </div>
+          <h3 class="modal-title" id="modalTitle"></h3>
+        </div>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close technical details">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-stack mono" id="modalStack"></div>
+
+        <section class="modal-section">
+          <h4 class="modal-section__title mono" data-i18n="modal.architecture">System Architecture</h4>
+          <div class="arch-pipeline mono" id="modalPipeline"></div>
+          <p class="modal-section__text" id="modalArchitecture"></p>
+        </section>
+
+        <section class="modal-section">
+          <h4 class="modal-section__title mono" data-i18n="modal.features">Key Highlights</h4>
+          <ul class="modal-list" id="modalFeatures"></ul>
+        </section>
+
+        <section class="modal-section">
+          <h4 class="modal-section__title mono" data-i18n="modal.lessons">Engineering Takeaways</h4>
+          <ul class="modal-list modal-list--lessons" id="modalLessons"></ul>
+        </section>
+      </div>
+
+      <div class="modal-footer">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn--primary" id="modalLiveBtn">
+          <span data-i18n="projects.liveDemo">Live Demo</span>
+          <svg class="btn__icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+            <polyline points="15 3 21 3 21 9"/>
+            <line x1="10" y1="14" x2="21" y2="3"/>
+          </svg>
+        </a>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn--secondary" id="modalSourceBtn">
+          <span data-i18n="projects.sourceCode">Source Code</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
